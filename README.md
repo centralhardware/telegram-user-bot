@@ -1,4 +1,4 @@
-# rust_telegram_user_bot
+# telegram-user-bot
 
 A Telegram **user** bot: it logs in as a person's own account, not a bot account,
 and records everything that happens in that account's chats to ClickHouse. That
