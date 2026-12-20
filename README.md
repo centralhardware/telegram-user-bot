@@ -161,3 +161,7 @@ Typed into any chat, from the logged-in account.
 
 Only one backfill runs per chat at a time. The full rules are in
 `src/handlers/backfill_chat/mod.rs`.
+
+## License
+
+AGPL-3.0, see [LICENSE](LICENSE).
