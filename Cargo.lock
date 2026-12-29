@@ -101,9 +101,9 @@ checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 
 [[package]]
 name = "async-trait"
-version = "0.1.92"
+version = "0.1.94"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "82f6aeea286b8eb4dd3431a1be1b59d290ace00f5bfd8e2a159bc2a05e2c1667"
+checksum = "194a8d183835329f39147f88da0e3c5ef20ede9034be0354e340b6fdd8ec539a"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -814,7 +814,7 @@ checksum = "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b"
 [[package]]
 name = "grammers-client"
 version = "0.12.0"
-source = "git+https://codeberg.org/Lonami/grammers.git#b2840bdc1db78047a874ea9dab8996b566097bc4"
+source = "git+https://codeberg.org/Lonami/grammers.git#e6d80fc016a5808ee30f47ce33cf75a009a45afd"
 dependencies = [
  "futures-util",
  "grammers-crypto",
@@ -832,7 +832,7 @@ dependencies = [
 [[package]]
 name = "grammers-crypto"
 version = "0.12.0"
-source = "git+https://codeberg.org/Lonami/grammers.git#b2840bdc1db78047a874ea9dab8996b566097bc4"
+source = "git+https://codeberg.org/Lonami/grammers.git#e6d80fc016a5808ee30f47ce33cf75a009a45afd"
 dependencies = [
  "aes",
  "ctr",
@@ -849,7 +849,7 @@ dependencies = [
 [[package]]
 name = "grammers-mtproto"
 version = "0.12.0"
-source = "git+https://codeberg.org/Lonami/grammers.git#b2840bdc1db78047a874ea9dab8996b566097bc4"
+source = "git+https://codeberg.org/Lonami/grammers.git#e6d80fc016a5808ee30f47ce33cf75a009a45afd"
 dependencies = [
  "crc32fast",
  "flate2",
@@ -864,7 +864,7 @@ dependencies = [
 [[package]]
 name = "grammers-mtsender"
 version = "0.12.0"
-source = "git+https://codeberg.org/Lonami/grammers.git#b2840bdc1db78047a874ea9dab8996b566097bc4"
+source = "git+https://codeberg.org/Lonami/grammers.git#e6d80fc016a5808ee30f47ce33cf75a009a45afd"
 dependencies = [
  "bytes",
  "grammers-mtproto",
@@ -879,7 +879,7 @@ dependencies = [
 [[package]]
 name = "grammers-session"
 version = "0.12.0"
-source = "git+https://codeberg.org/Lonami/grammers.git#b2840bdc1db78047a874ea9dab8996b566097bc4"
+source = "git+https://codeberg.org/Lonami/grammers.git#e6d80fc016a5808ee30f47ce33cf75a009a45afd"
 dependencies = [
  "grammers-tl-types",
  "libsql",
@@ -890,7 +890,7 @@ dependencies = [
 [[package]]
 name = "grammers-tl-gen"
 version = "0.12.0"
-source = "git+https://codeberg.org/Lonami/grammers.git#b2840bdc1db78047a874ea9dab8996b566097bc4"
+source = "git+https://codeberg.org/Lonami/grammers.git#e6d80fc016a5808ee30f47ce33cf75a009a45afd"
 dependencies = [
  "grammers-tl-parser",
 ]
@@ -898,7 +898,7 @@ dependencies = [
 [[package]]
 name = "grammers-tl-parser"
 version = "2.0.0"
-source = "git+https://codeberg.org/Lonami/grammers.git#b2840bdc1db78047a874ea9dab8996b566097bc4"
+source = "git+https://codeberg.org/Lonami/grammers.git#e6d80fc016a5808ee30f47ce33cf75a009a45afd"
 dependencies = [
  "crc32fast",
 ]
@@ -906,7 +906,7 @@ dependencies = [
 [[package]]
 name = "grammers-tl-types"
 version = "0.12.0"
-source = "git+https://codeberg.org/Lonami/grammers.git#b2840bdc1db78047a874ea9dab8996b566097bc4"
+source = "git+https://codeberg.org/Lonami/grammers.git#e6d80fc016a5808ee30f47ce33cf75a009a45afd"
 dependencies = [
  "grammers-tl-gen",
  "grammers-tl-parser",
@@ -2175,7 +2175,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys 0.4.15",
- "windows-sys 0.59.0",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -3067,15 +3067,6 @@ name = "windows-sys"
 version = "0.52.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "282be5f36a8ce781fad8c8ae18fa3f9beff57ec1b52cb3de0789201425d9a33d"
-dependencies = [
- "windows-targets",
-]
-
-[[package]]
-name = "windows-sys"
-version = "0.59.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1e38bc4d79ed67fd075bcc251a1c39b32a1776bbe92e5bef1f0bf1f8c531853b"
 dependencies = [
  "windows-targets",
 ]
